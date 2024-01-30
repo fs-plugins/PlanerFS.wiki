@@ -9,10 +9,8 @@ fast überall hilft die HELP-Taste ! (zumindest in Images, wo die entsprechend e
 
 ### im PlanerFS:
 
-* wählen Sie im planerFS: Menü -> PlanerFS Einstellungen
-* Tragen sie die ermittelte URL unter 'Download-Adresse für Datenaktualisierung' ein
+* URL(s) eintragen in Datei PlanerFS_online.txt (je URL eine Zeile, ohne Leerzeichen nach https!)
 * wählen Sie Optionen für
-* - Name for download-file
 * - Download akt. Daten automatisch
 
 ### Kalender aus Outlook verwenden:
