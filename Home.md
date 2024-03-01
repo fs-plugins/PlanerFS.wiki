@@ -1,6 +1,17 @@
 
 fast überall hilft die HELP-Taste ! (zumindest in Images, wo die entsprechend eingebunden ist)
 
+# Termine mit Kategorie "Timer"
+Termine mit der Kategorie Timer sind vorgesehen, um häufige Erinnerungen zB zum Wecken, Medikamenteneinnahme u.ä. zu realisieren, ohne dass damit Kalender/Terminliste "zugemüllt" werden)
+
+# Schichtplan/Belegungsplan
+ist vorgesehen, um häufige Termine, Termine welche viele Tage dauern (Urlaube, Schichten, Belegungspläne und ähnliches) zu realisieren und dabei den Kalender dennoch übersichtlich zu halten
+wenn Termine genau die gleiche Bezeichnung haben, wie in der Schicht-Einstellung festgelegt wurde, werden sie im Kalender unterhalb des Datumfeldes angezeigt und nicht in der Terminliste aufgeführt
+
+Menü->Einstellungen->Schichtplanfunktion verwenden = ja
+Menü->Schicht-Einstellung: Texte und Farben festlegen
+(wenn die hier festgelegten Texte im Termin erkannt werden, werden sie nicht als Termin sondern unten farbig im Kalender angezeigt und nicht gelistet) 
+
 # wie kann man Kalender aus anderen Programmen/Quellen verwenden?
 ### im Google-Kalender:
 
