@@ -8,9 +8,10 @@ Termine mit der Kategorie Timer sind vorgesehen, um häufige Erinnerungen zB zum
 ist vorgesehen, um häufige Termine, Termine welche viele Tage dauern (Urlaube, Schichten, Belegungspläne und ähnliches) zu realisieren und dabei den Kalender dennoch übersichtlich zu halten
 wenn Termine genau die gleiche Bezeichnung haben, wie in der Schicht-Einstellung festgelegt wurde, werden sie im Kalender unterhalb des Datumfeldes angezeigt und nicht in der Terminliste aufgeführt
 
-Menü->Einstellungen->Schichtplanfunktion verwenden = ja
-Menü->Schicht-Einstellung: Texte und Farben festlegen
-(wenn die hier festgelegten Texte im Termin erkannt werden, werden sie nicht als Termin sondern unten farbig im Kalender angezeigt und nicht gelistet) 
+* Menü->Einstellungen->Schichtplanfunktion verwenden = ja
+* Menü->Schicht-Einstellung: Texte und Farben festlegen
+* (wenn die hier festgelegten Texte im Termin erkannt werden, werden sie nicht als Termin sondern unten farbig im Kalender angezeigt und nicht gelistet)
+
 
 # wie kann man Kalender aus anderen Programmen/Quellen verwenden?
 ### im Google-Kalender:
@@ -32,11 +33,6 @@ Menü->Schicht-Einstellung: Texte und Farben festlegen
 ### Kalender aus nextCloud verwenden:
 * URL eintragen in Datei PlanerFS_online.txt (ohne Leerzeichen nach https!)
 * z.B. https ://SERVER/remote.php/dav/public-calendars/myCalendar?export 
-
-# Schichtplan/Belegungsplan
-* Menü->Einstellungen->Schichtplanfunktion verwenden = ja
-* Menü->Schicht-Einstellung: Texte und Farben festlegen
-* (wenn die hier festgelegten Texte im Termin erkannt werden, werden sie nicht als Termin sondern unten farbig im Kalender angezeigt und nicht gelistet) 
 
 
 # Schnittstelle/Export für andere Anwendungen
